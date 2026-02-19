@@ -1,0 +1,7 @@
+{
+  "name": " ဓာတ်ပုံ AI",
+  "description": "Gemini 2.5 Flash Image ကို အသုံးပြု၍ သင်၏ ဓာတ်ပုံများကို စိတ်ကြိုက် ပြင်ဆင်ပေးနိုင်သော AI application ဖြစ်ပါသည်။",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
